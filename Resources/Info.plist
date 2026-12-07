@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Huddle</string>
+    <key>CFBundleDisplayName</key><string>Huddle</string>
+    <key>CFBundleIdentifier</key><string>app.huddle.mac</string>
+    <key>CFBundleExecutable</key><string>Huddle</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSContactsUsageDescription</key>
+    <string>Huddle adds the people you text to your Contacts group and lets you pick a Contacts group to send to.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Huddle sends your reminders through the Messages app, from your own number.</string>
+    <key>NSHumanReadableCopyright</key><string>Made for a men's group</string>
+</dict>
+</plist>
